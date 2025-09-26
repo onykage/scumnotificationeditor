@@ -34,3 +34,6 @@ The executable will be in `dist/`.
 - Color picker writes RGB as `R-G-B` into the color field.
 - Message is limited to 300 characters.
 - Right panel shows live JSON with syntax highlighting and a **Save JSON…** button that defaults to your Desktop folder.
+
+
+Here is the build in if you want it. https://drive.google.com/file/d/1oj4dQ-jnvvS4QJ8s-Hloi-eEGHCl7TJN/view?usp=drive_link
